@@ -1,0 +1,7 @@
+\copy raw.stops FROM 'data/raw/tag_gtfs_2026-12-26/stops.txt' WITH (FORMAT csv, HEADER true, ENCODING 'UTF8')
+\copy raw.routes FROM 'data/raw/tag_gtfs_2026-12-26/routes.txt' WITH (FORMAT csv, HEADER true, ENCODING 'UTF8')
+\copy raw.trips FROM 'data/raw/tag_gtfs_2026-12-26/trips.txt' WITH (FORMAT csv, HEADER true, ENCODING 'UTF8')
+\copy raw.stop_times FROM 'data/raw/tag_gtfs_2026-12-26/stop_times.txt' WITH (FORMAT csv, HEADER true, ENCODING 'UTF8')
+\copy raw.calendar FROM 'data/raw/tag_gtfs_2026-12-26/calendar.txt' WITH (FORMAT csv, HEADER true, ENCODING 'UTF8')
+\copy raw.calendar_dates FROM 'data/raw/tag_gtfs_2026-12-26/calendar_dates.txt' WITH (FORMAT csv, HEADER true, ENCODING 'UTF8')
+\copy raw.shapes FROM 'data/raw/tag_gtfs_2026-12-26/shapes.txt' WITH (FORMAT csv, HEADER true, ENCODING 'UTF8')
